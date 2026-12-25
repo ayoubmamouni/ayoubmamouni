@@ -48,22 +48,6 @@ I build practical digital products, work with AI and modern web technologies, an
 
 ---
 
-### GitHub Stats
-
-<p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=ayoubmamouni&show_icons=true&theme=radical&hide_border=true" alt="GitHub Stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=ayoubmamouni&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ayoubmamouni&theme=radical&hide_border=true" alt="GitHub Streak" />
-</p>
-
----
-
 ### Connect
 
 <p align="center">
