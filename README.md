@@ -4,7 +4,7 @@
 
 ### Domain Investor · SaaS Founder · Full-Stack Developer
 
-📍 Khouribga, Morocco · 🚀 Building tools for domainers
+Morocco · Building tools for domainers
 
 [![Website](https://img.shields.io/badge/Website-poko.ma/ayoub-blue?style=for-the-badge&logo=google-chrome)](https://poko.ma/ayoub)
 [![DomainNameRater](https://img.shields.io/badge/DomainNameRater-AI_Valuation-green?style=for-the-badge&logo=google)](https://domainnamerater.com)
@@ -16,10 +16,10 @@
 
 ### About Me
 
-Full-stack developer, domain investor, and founder based in Khouribga, Morocco.  
+Full-stack developer, domain investor, and founder based in Khouribga, Morocco.
 
-Founder of **[POKO.ma](https://poko.ma)** — a platform for creating professional digital identities and portfolios.  
-Also founder of **[DomainNameRater.com](https://domainnamerater.com)**, an AI-powered domain valuation tool for domainers.  
+Founder of **[POKO.ma](https://poko.ma)** - a platform for creating professional digital identities and portfolios.  
+Also founder of **[DomainNameRater.com](https://domainnamerater.com)**, an AI-powered domain valuation tool for domainers.
 
 I build practical digital products, work with AI and modern web technologies, and turn ideas into real tools.
 
@@ -45,15 +45,15 @@ I build practical digital products, work with AI and modern web technologies, an
 ### GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ayoubmamouni&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=ayoubmamouni&show_icons=true&theme=dark&hide_border=true" alt="GitHub Stats" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayoubmamouni&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayoubmamouni&layout=compact&theme=dark&hide_border=true" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ayoubmamouni&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ayoubmamouni&theme=dark&hide_border=true" alt="GitHub Streak" />
 </p>
 
 ---
