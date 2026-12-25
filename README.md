@@ -4,7 +4,7 @@
 
 ### Domain Investor · SaaS Founder · Full-Stack Developer
 
-📍 Morocco · 🚀 Building tools for domainers
+📍 Khouribga, Morocco · 🚀 Building tools for domainers
 
 [![Website](https://img.shields.io/badge/Website-poko.ma/ayoub-blue?style=for-the-badge&logo=google-chrome)](https://poko.ma/ayoub)
 [![DomainNameRater](https://img.shields.io/badge/DomainNameRater-AI_Valuation-green?style=for-the-badge&logo=google)](https://domainnamerater.com)
@@ -16,10 +16,12 @@
 
 ### About Me
 
-Entrepreneur and domain investor focused on building practical tools for the domain industry.  
-Founder of **DomainNameRater.com** — an AI-powered domain valuation platform used by domainers worldwide.  
+Full-stack developer, domain investor, and founder based in Khouribga, Morocco.  
 
-I also work on PropTech solutions for the Moroccan market and enjoy turning ideas into working products with modern web technologies.
+Founder of **[POKO.ma](https://poko.ma)** — a platform for creating professional digital identities and portfolios.  
+Also founder of **[DomainNameRater.com](https://domainnamerater.com)**, an AI-powered domain valuation tool for domainers.  
+
+I build practical digital products, work with AI and modern web technologies, and turn ideas into real tools.
 
 ---
 
@@ -59,6 +61,7 @@ I also work on PropTech solutions for the Moroccan market and enjoy turning idea
 ### Connect
 
 <p align="center">
+  <a href="https://poko.ma/ayoub"><img src="https://img.shields.io/badge/POKO.ma-Profile-blue?style=for-the-badge&logo=google-chrome" alt="POKO.ma" /></a>
   <a href="https://linkedin.com/in/ayoub-mamouni"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://instagram.com/ayoubmamoney"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
   <a href="https://facebook.com/ayoubmamoney"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
