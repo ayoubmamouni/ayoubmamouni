@@ -18,7 +18,7 @@
 
 ### About Me
 
-Full-stack developer, domain investor, and founder based in **Khouribga, Morocco**.
+Full-stack developer, domain investor, and founder based in **Morocco**.
 
 Founder of **[POKO.ma](https://poko.ma)** - a platform for creating professional digital identities and portfolios.  
 Also founder of **[DomainNameRater.com](https://domainnamerater.com)** - an AI-powered domain valuation tool for domainers.
